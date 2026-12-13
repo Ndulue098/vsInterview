@@ -1,4 +1,12 @@
 console.log("hello world!!!")
-function greet(){
-  return "hay there";
+
+const arrItem=[]
+const newItem="code"
+
+function addItem(item){
+    arrItem.push(item)
+    console.log(arrItem)
+    return arrItem
 }
+
+addItem(newItem) 
